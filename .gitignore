@@ -1,0 +1,16 @@
+# Entorno virtual (no se sube: cada uno lo recrea con requirements.txt)
+venv/
+
+# Credenciales — ¡NUNCA subir a GitHub! Son como tu contraseña.
+credentials/
+*.json
+!notebooks/*.json
+
+# Datos grandes (no se suben; se documenta de dónde bajarlos)
+data/*.parquet
+data/*.csv
+
+# Cache de Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
